@@ -20,6 +20,7 @@ export default function Page() {
       >
         Hello World
       </motion.h1>
+      <div className="flex justify-center items-center gap-6">
       <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.98 }}>
         <Link
           href="/counter"
@@ -28,6 +29,15 @@ export default function Page() {
           Counter Pageへ
         </Link>
       </motion.div>
+      <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.98 }}>
+        <Link
+          href="/todo"
+          className="border-2 bg-gray-300 rounded-full px-3 py-1 shadow-2xl shadow-gray-700"
+        >
+          Todo Pageへ
+        </Link>
+      </motion.div>
+      </div>
     </motion.div>
   );
 }
