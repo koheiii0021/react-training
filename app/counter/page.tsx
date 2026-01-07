@@ -15,9 +15,14 @@ export default function CounterPage() {
       transition={{ duration: 0.4, ease: "easeOut" }}
     >
       <div className="flex flex-col items-center gap-6 border-2 border-gray-400 px-13 pt-20 pb-20 bg-gray-200 rounded-4xl shadow-2xl shadow-gray-500">
-        <h2 className="font-bold text-2xl text-gray-400 mb-10">
+        <motion.h2
+          className="font-bold text-2xl text-gray-400 mb-10 drop-shadow-[0_2px_4px_rgba(0,0,0,0.25)]"
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.1 }}
+        >
           React Counter
-        </h2>
+        </motion.h2>
         <p className="flex justify-center text-5xl text-blue-700 font-bold mb-5">
           {count}
         </p>
